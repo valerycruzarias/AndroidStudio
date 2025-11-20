@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MarketOnline</string>
+    <string name="reg_strate">REGÍSTRATE</string>
+    <string name="market">Market</string>
+    <string name="online">Online</string>
+    <string name="crea_una_cuenta">Crea una cuenta.</string>
+    <string name="logo">Logo</string>
+    <string name="marketonline">MarketOnline</string>
+    <string name="todo">Todo</string>
+    <string name="mujer">Mujer</string>
+</resources>
